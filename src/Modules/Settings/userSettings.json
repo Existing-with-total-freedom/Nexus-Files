@@ -1,0 +1,47 @@
+{
+    "global": {
+        "application": {
+            "language": "en-us"
+        },
+        "network": {
+            "rateLimit": 1125899906842624
+        }
+    },
+    "yt-dlp": {
+        "filter": {
+            "activeted": false,
+            "allowed": [],
+            "blocked": [],
+            "mode": {
+                "simples": "title~='(?i)(AMV|amv|GMV|gmv|AmV|aMV|AMv|music|musica|Musica|música|song|rap|sound|track|audio|melody|lyrics|beat|album|single|official audio|music video)' & title!~='(?i)(preview|demo|teaser|trailer|sample|premiere)'",
+                "custom": false
+            }
+        },
+        "thumbnail": {
+            "format": "jpg"
+        },
+        "audio": {
+            "quality": 0
+        },
+        "network": {
+            "retries": 20,
+            "fragment-retries": 20,
+            "sleep-requests": 5,
+            "sleep-interval": 3,
+            "max-sleep-interval": 15,
+            "max-concurrent-downloads": 5
+        },
+        "cache": {
+            "path": "Auto",
+            "activeted": true
+        },
+        "output": {
+            "path": "Download"
+        },
+        "channel": {
+            "avatar": {
+                "format": "png"
+            }
+        }
+    }
+}

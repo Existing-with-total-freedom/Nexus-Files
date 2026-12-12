@@ -1,6 +1,6 @@
 {
   "name": "nexus-files",
-  "version": "2.0.6",
+  "version": "4.0.0",
   "description": "An application made with the aim of simplifying the download of books, music midias mangas and much more",
   "keywords": [
     "songs",
@@ -11,11 +11,12 @@
   ],
   "license": "ISC",
   "author": "Saiyo",
-  "type": "commonjs",
-  "main": "index.js",
+  "type": "module",
+  "main": "./src/Modules/Download/youtube.js",
   "scripts": {
     "build": "npx caxa --input . --output Nexus-files.exe -- {{caxa}}/node_modules/.bin/node {{caxa}}/index.js",
-    "test": "cls && node index.js"
+    "test": "cls && node index.js",
+    "dev": "tsx src/Modules/Download/download.service.ts"
   },
   "dependencies": {
     "@inquirer/prompts": "^8.5.2",
@@ -27,6 +28,12 @@
     "express": "^5.2.1",
     "open": "^11.0.0",
     "ora": "^9.4.0",
-    "qrcode": "^1.5.4"
+    "p-limit": "^7.3.3",
+    "qrcode": "^1.5.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
   }
 }

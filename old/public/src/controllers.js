@@ -13,9 +13,6 @@ const Translation = require("../json/Translation.json")
 const { spawnSync, spawn, exec } = require("child_process")
 const YtdlWebsite = ["www.youtube.com", "www.instagram.com"]
 const WaitSeconds = (Seconds) => new Promise((r) => { setTimeout(r, Seconds * 1000) })
-const DevTools = {
-    Debug: false
-}
 async function VerifyFolders() {
     fs.mkdir(Cache, { recursive: true })
     fs.mkdir(Logs, { recursive: true })
